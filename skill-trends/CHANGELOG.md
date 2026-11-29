@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-11-29
+
+- [오늘의 보고서](2026/11/2026-11-29.md): WordPress 공식 스킬 신규 소개 5개 (wp-project-triage, wp-block-development, wp-block-themes, wp-plugin-development, wp-playground).
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/e23cdcc40174e81612abbec94777e920505291a6)의 전체 2,693자와 인덱스 전체 17,415자를 main에서 가져와 작성본과 대조했다. 보고서 blob `d3682219a2af5546d80bf49ed597bb5198d992c7`, 인덱스 blob `9eb1ca6aca7a118a08aba3cfa46ab69387473572`.
+- 직전 7일의 신규 35개도 인덱스와 대조했다. 스킬 설치, Playground 실행, 사이트 접속 또는 배포는 하지 않았다.
+
 ## 2026-11-28
 
 - [오늘의 보고서](2026/11/2026-11-28.md): Docker 공식 스킬 신규 소개 5개 (docker-project-foundations, docker-build-strategies, docker-compose-patterns, docker-destructive-guardrails, docker-agent-config).
