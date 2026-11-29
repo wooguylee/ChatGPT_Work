@@ -527,3 +527,8 @@
 | wp-block-themes | 2026-11-29 |
 | wp-plugin-development | 2026-11-29 |
 | wp-playground | 2026-11-29 |
+| adaptive | 2026-11-30 |
+| edge-to-edge | 2026-11-30 |
+| navigation-3 | 2026-11-30 |
+| r8-analyzer | 2026-11-30 |
+| testing-setup | 2026-11-30 |
