@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-11-30
+
+- [오늘의 보고서](2026/11/2026-11-30.md): Google Android 공식 스킬 신규 소개 5개 (adaptive, edge-to-edge, navigation-3, r8-analyzer, testing-setup).
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/5593aa135631598b48a4b8e62b8e3c7c28df2e67)의 전체 2,729자와 인덱스 전체 17,561자를 main에서 가져와 작성본과 대조했다. 보고서 blob `fe3d0d68a26917ee603884788ac49b49785b8f7b`, 인덱스 blob `272b60483771bf54f313daa5b6f2cb0febd03ce8`.
+- 직전 7일 신규 35개를 인덱스에서 확인했다. 스킬 설치, 앱 실행, 빌드 설정 변경은 하지 않았다.
+
 ## 2026-11-29
 
 - [오늘의 보고서](2026/11/2026-11-29.md): WordPress 공식 스킬 신규 소개 5개 (wp-project-triage, wp-block-development, wp-block-themes, wp-plugin-development, wp-playground).
