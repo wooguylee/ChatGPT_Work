@@ -522,3 +522,8 @@
 | docker-compose-patterns | 2026-11-28 |
 | docker-destructive-guardrails | 2026-11-28 |
 | docker-agent-config | 2026-11-28 |
+| wp-project-triage | 2026-11-29 |
+| wp-block-development | 2026-11-29 |
+| wp-block-themes | 2026-11-29 |
+| wp-plugin-development | 2026-11-29 |
+| wp-playground | 2026-11-29 |
