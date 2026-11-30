@@ -532,3 +532,9 @@
 | navigation-3 | 2026-11-30 |
 | r8-analyzer | 2026-11-30 |
 | testing-setup | 2026-11-30 |
+| astro-developer | 2026-12-01 |
+| astro-code-review | 2026-12-01 |
+| changeset | 2026-12-01 |
+| writing-comments | 2026-12-01 |
+| analyze-github-action-logs | 2026-12-01 |
+| astro-test-perf | 2026-12-01 |
