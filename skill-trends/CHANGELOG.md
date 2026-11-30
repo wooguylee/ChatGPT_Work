@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-01
+
+- [오늘의 보고서](2026/12/2026-12-01.md): Astro 공식 기여·유지보수 스킬 신규 소개 6개 (astro-developer, astro-code-review, changeset, writing-comments, analyze-github-action-logs, astro-test-perf).
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/7c81c8ca4d4356f50e795cdd09e027ef9a36328f)의 전체 3,323자와 인덱스 전체 17,767자를 main에서 가져와 작성본과 대조했다. 보고서 blob `ef724aa8992d860a1152a35bd77e9374c4fdd608`, 인덱스 blob `8eb60028f7a758c46c9b90e3e9cd9f3ce0bed774`.
+- 직전 7일 신규 35개를 인덱스와 대조했다. 스킬 설치, CI 실행, PR 검토 또는 배포는 하지 않았다.
+
 ## 2026-11-30
 
 - [오늘의 보고서](2026/11/2026-11-30.md): Google Android 공식 스킬 신규 소개 5개 (adaptive, edge-to-edge, navigation-3, r8-analyzer, testing-setup).
