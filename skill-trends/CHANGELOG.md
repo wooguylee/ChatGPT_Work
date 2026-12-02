@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-02
+
+- [오늘의 보고서](2026/12/2026-12-02.md): TanStack AI 공식 스킬 6개 신규 소개 (ai-core/structured-outputs, ai-core/tool-calling, ai-persistence, tanstack-ai-memory, ai-mcp, ai-skills).
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/18f0a2801afe3ce53ef13dc345a19d5f4e0b298b)의 전체 3,426자와 인덱스 전체 17,968자를 main에서 가져와 작성본과 대조했다. 보고서 blob `4cec20577588bb94356668e48e47036d84ab2819`, 인덱스 blob `a86d03b6cb0c07638bc3b1faaca9c635878cc896`.
+- 직전 7일 신규 36개를 인덱스와 대조했다. 패키지 설치, 모델 호출, MCP 접속은 하지 않았다.
+
 ## 2026-12-01
 
 - [오늘의 보고서](2026/12/2026-12-01.md): Astro 공식 기여·유지보수 스킬 신규 소개 6개 (astro-developer, astro-code-review, changeset, writing-comments, analyze-github-action-logs, astro-test-perf).
