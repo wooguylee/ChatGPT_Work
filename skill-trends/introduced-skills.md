@@ -538,3 +538,9 @@
 | writing-comments | 2026-12-01 |
 | analyze-github-action-logs | 2026-12-01 |
 | astro-test-perf | 2026-12-01 |
+| ai-core/structured-outputs | 2026-12-02 |
+| ai-core/tool-calling | 2026-12-02 |
+| ai-persistence | 2026-12-02 |
+| tanstack-ai-memory | 2026-12-02 |
+| ai-mcp | 2026-12-02 |
+| ai-skills | 2026-12-02 |
