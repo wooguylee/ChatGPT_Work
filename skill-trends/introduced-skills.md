@@ -544,3 +544,9 @@
 | tanstack-ai-memory | 2026-12-02 |
 | ai-mcp | 2026-12-02 |
 | ai-skills | 2026-12-02 |
+| firebase-hosting-basics | 2026-12-03 |
+| firebase-app-hosting-basics | 2026-12-03 |
+| firebase-auth-basics | 2026-12-03 |
+| firebase-firestore | 2026-12-03 |
+| firebase-data-connect | 2026-12-03 |
+| firebase-remote-config-basics | 2026-12-03 |
