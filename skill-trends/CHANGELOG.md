@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-03
+
+- [오늘의 보고서](2026/12/2026-12-03.md): Firebase 공식 스킬 6개 신규 소개 (firebase-hosting-basics, firebase-app-hosting-basics, firebase-auth-basics, firebase-firestore, firebase-data-connect, firebase-remote-config-basics).
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/ac91a5b57baa1b7402d9ad6cb0e3e0e560807f88)의 전체 3,391자와 인덱스 전체 18,214자를 main에서 가져와 작성본과 대조했다. 보고서 blob `c326bb8347b408256abd09fe8406e65c6a077830`, 인덱스 blob `30b0fab448d622a8e6de6b3c37a677a108b9cad9`.
+- 직전 7일 신규 37개를 인덱스와 대조했다. 스킬 설치, 계정 연결, 배포는 하지 않았다.
+
 ## 2026-12-02
 
 - [오늘의 보고서](2026/12/2026-12-02.md): TanStack AI 공식 스킬 6개 신규 소개 (ai-core/structured-outputs, ai-core/tool-calling, ai-persistence, tanstack-ai-memory, ai-mcp, ai-skills).
