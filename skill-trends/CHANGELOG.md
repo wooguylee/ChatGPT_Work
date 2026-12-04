@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-04
+
+- [오늘의 보고서](2026/12/2026-12-04.md): Cloudflare 공식 스킬 5개 신규 소개 (artifacts, flagship, sandbox-next, sandbox-migrate-to-next, gateway-workers).
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/f5c7f4b496dbc56f7e874e072516f68506e2bcdf)의 전체 2,700자와 인덱스 전체 18,371자를 main에서 가져와 대조했다. 보고서 blob `38ab60f5cd4fa3a9ebfb05fbbfa800584f444333`, 인덱스 blob `f3c98c265b1d98be4c3a73b64d5b2c5b56e1ba27`.
+- 직전 7일 신규 38개를 인덱스와 대조했다. 스킬 설치, 실행, 서비스 설정 변경은 하지 않았다.
+
 ## 2026-12-03
 
 - [오늘의 보고서](2026/12/2026-12-03.md): Firebase 공식 스킬 6개 신규 소개 (firebase-hosting-basics, firebase-app-hosting-basics, firebase-auth-basics, firebase-firestore, firebase-data-connect, firebase-remote-config-basics).
