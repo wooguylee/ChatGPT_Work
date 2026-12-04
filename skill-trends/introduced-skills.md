@@ -550,3 +550,8 @@
 | firebase-firestore | 2026-12-03 |
 | firebase-data-connect | 2026-12-03 |
 | firebase-remote-config-basics | 2026-12-03 |
+| artifacts | 2026-12-04 |
+| flagship | 2026-12-04 |
+| sandbox-next | 2026-12-04 |
+| sandbox-migrate-to-next | 2026-12-04 |
+| gateway-workers | 2026-12-04 |
