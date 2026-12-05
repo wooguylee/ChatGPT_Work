@@ -555,3 +555,9 @@
 | sandbox-next | 2026-12-04 |
 | sandbox-migrate-to-next | 2026-12-04 |
 | gateway-workers | 2026-12-04 |
+| build-perf-baseline | 2026-12-05 |
+| eval-performance | 2026-12-05 |
+| incremental-build | 2026-12-05 |
+| build-parallelism | 2026-12-05 |
+| resolve-project-references | 2026-12-05 |
+| test-value-evidence | 2026-12-05 |
