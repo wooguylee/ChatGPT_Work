@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-05
+
+- [오늘의 보고서](2026/12/2026-12-05.md): .NET 팀 공식 스킬 6개 신규 소개 (build-perf-baseline, eval-performance, incremental-build, build-parallelism, resolve-project-references, test-value-evidence).
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/ffbba0f4e4e6a3df52b2cd98fb1eb81ac99d161e)의 전체 3,205자와 인덱스 전체 18,593자를 main에서 가져와 대조했다. 보고서 blob `fe561253ca9c42c425bc8e05d28c13478c4707b8`, 인덱스 blob `8e60816e66fccca96006d86635e1239d883e3de3`.
+- 직전 7일 신규 38개가 인덱스에 있는지 확인했다. 스킬 설치, 빌드 실행, 로그 생성은 하지 않았다.
+
 ## 2026-12-04
 
 - [오늘의 보고서](2026/12/2026-12-04.md): Cloudflare 공식 스킬 5개 신규 소개 (artifacts, flagship, sandbox-next, sandbox-migrate-to-next, gateway-workers).
