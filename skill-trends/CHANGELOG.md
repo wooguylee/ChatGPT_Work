@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-07
+
+- [오늘의 보고서](2026/12/2026-12-07.md): Unity 공식 스킬 6개 신규 소개 (unity-cli, create-ui, fix-3d-physics-collisions, initialize-ai-navigation, urp-postprocessing, validate-urp-render-graph-renderer-feature).
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/b76d0d2d2494b4fce89051ca215e9cf36f842f2f)의 전체 2,894자와 인덱스 전체 19,007자를 main에서 가져와 대조했다. 보고서 blob `8dc3cdc500d10a4c6c33e442039c4c1b48e75282`, 인덱스 blob `bf8bb811fd0093bab292accf54c023dbd99f1ec1`.
+- 직전 7일 신규 40개의 인덱스 누락은 없었다. 플러그인 설치, Editor 연결, 프로젝트 변경, 실행 테스트는 하지 않았다.
+
 ## 2026-12-06
 
 - [오늘의 보고서](2026/12/2026-12-06.md): AWS 공식 Agent Toolkit 스킬 6개 신규 소개 (aws-iam, aws-cdk, aws-cloudformation, aws-compute, aws-deployment, aws-serverless).
