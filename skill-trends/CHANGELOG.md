@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-06
+
+- [오늘의 보고서](2026/12/2026-12-06.md): AWS 공식 Agent Toolkit 스킬 6개 신규 소개 (aws-iam, aws-cdk, aws-cloudformation, aws-compute, aws-deployment, aws-serverless).
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/18327b0db85f80e1c02e3e7d8262a3e1e3ca4f77)의 전체 3,092자와 인덱스 전체 18,772자를 main에서 가져와 대조했다. 보고서 blob `810226eea6a39764b0332f23e8b62f52c7f89f6c`, 인덱스 blob `b35ec541c5b27634f990c379ebd448a8b4687a57`.
+- 직전 7일 신규 39개가 인덱스에 있는지 확인했다. 설치, AWS 계정 연결, 정책 변경, 배포는 하지 않았다.
+
 ## 2026-12-05
 
 - [오늘의 보고서](2026/12/2026-12-05.md): .NET 팀 공식 스킬 6개 신규 소개 (build-perf-baseline, eval-performance, incremental-build, build-parallelism, resolve-project-references, test-value-evidence).
