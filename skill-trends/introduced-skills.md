@@ -561,3 +561,9 @@
 | build-parallelism | 2026-12-05 |
 | resolve-project-references | 2026-12-05 |
 | test-value-evidence | 2026-12-05 |
+| aws-iam | 2026-12-06 |
+| aws-cdk | 2026-12-06 |
+| aws-cloudformation | 2026-12-06 |
+| aws-compute | 2026-12-06 |
+| aws-deployment | 2026-12-06 |
+| aws-serverless | 2026-12-06 |
