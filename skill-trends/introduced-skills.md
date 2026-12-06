@@ -567,3 +567,9 @@
 | aws-compute | 2026-12-06 |
 | aws-deployment | 2026-12-06 |
 | aws-serverless | 2026-12-06 |
+| unity-cli | 2026-12-07 |
+| create-ui | 2026-12-07 |
+| fix-3d-physics-collisions | 2026-12-07 |
+| initialize-ai-navigation | 2026-12-07 |
+| urp-postprocessing | 2026-12-07 |
+| validate-urp-render-graph-renderer-feature | 2026-12-07 |
