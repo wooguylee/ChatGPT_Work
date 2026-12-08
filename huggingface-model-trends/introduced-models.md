@@ -449,3 +449,8 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 - soketlabs/EKA-1 및 같은 계열의 포맷·양자화·경미한 파생본. RASLNet 52층(23 Mamba-2, 23 MoE, 6 MLA), 6.52T 토큰 사전학습, 26.3B 전체·3.6B 활성, 64K, Apache-2.0. 가중치 12/01 발표·관찰 12/07 KST. 근거: [2026-12-07 보고서](2026/12/2026-12-07.md)
 - microsoft/Sico-GUI-0.8B·2B·4B·9B 와 동일 계열의 양자화·포맷·경미한 파생본. Qwen3.5 초기화와 상태 전이 그래프 기반 학습 데이터 재생성·교정의 반복 절차(4B 7회)를 결합한 별도 Android GUI 분기. 스크린샷·텍스트 → 동작, 4B 카드 MIT, 카드 출시 12/04·관찰 12/07 KST. 근거: [2026-12-07 보고서](2026/12/2026-12-07.md)
 - salesforce-sovereign-intelligence/SOV-Omni-1-Mini 및 같은 계열의 포맷·양자화·경미한 파생본. Gemma 4 31B 위에 Whisper large-v3-turbo 특징 투영과 다회차 도구용 학습을 추가한 31.4B 영어 음성·텍스트 → 텍스트·함수 호출 분기. 음성 출력은 외부 TTS. Apache-2.0, 발표 12/03·관찰 12/07 KST. 근거: [2026-12-07 보고서](2026/12/2026-12-07.md)
+
+### 2026-12-08
+
+- CohereLabs/cohere-transcribe-2.0·2.0-nano 및 동일 계열의 vLLM 배치·크기·양자화·포맷·경미한 파생본. 새 FastConformer 변형과 GQA 디코더의 처음부터 학습, 시간 정렬 학습 및 자동 언어 감지를 확인한 주요 세대 변경. 2B·450M, 한국어 등 14개 언어 음성 → 전사와 타임스탬프, 네이티브 스트리밍 미지원, Apache-2.0. 공개 12/07·관찰 12/08 KST. 근거: [2026-12-08 보고서](2026/12/2026-12-08.md)
+- GensPI/Vidu-S3의 Avatar·Editing Pro/Mini 및 같은 계열의 W4A8·INT8·포맷·경미한 파생본. 실시간 아바타·영상 편집의 본체+작업별 정제기 구조. Avatar 133B/24B 활성 또는 19B에 13B 정제기, Editing 125B/16B 활성 또는 12.8B에 6B 정제기. 공개 카드에 Game 없음. Community Model License에서 한국 제외, 별도 서면 허가 예외. 논문 제출 12/03·가중치 공개 안내 12/07·관찰 12/08 KST. 근거: [2026-12-08 보고서](2026/12/2026-12-08.md)
