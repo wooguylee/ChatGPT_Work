@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-08
+
+- [오늘의 보고서](2026/12/2026-12-08.md): Expo 공식 EAS 스킬 5개 신규 소개 (eas-workflows, eas-simulator, eas-app-stores, eas-update-insights, eas-observe).
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/12d2d1bb3a58676c0bc6e5c404dae6c5e5935c3f)의 전체 2,220자와 인덱스 전체 19,167자를 main에서 가져와 대조했다. 보고서 blob `ca622b2a0a96cffb96b2574b7e05a731359f8ff0`, 인덱스 blob `dbca86a3a706646265bad22148894268ca0a4561`.
+- 직전 7일 신규 41개의 인덱스 누락은 없었다. 스킬 설치, 계정 연결, 빌드, 원격 세션 시작, 제출은 하지 않았다.
+
 ## 2026-12-07
 
 - [오늘의 보고서](2026/12/2026-12-07.md): Unity 공식 스킬 6개 신규 소개 (unity-cli, create-ui, fix-3d-physics-collisions, initialize-ai-navigation, urp-postprocessing, validate-urp-render-graph-renderer-feature).
