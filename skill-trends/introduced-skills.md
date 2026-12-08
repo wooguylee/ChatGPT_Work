@@ -573,3 +573,8 @@
 | initialize-ai-navigation | 2026-12-07 |
 | urp-postprocessing | 2026-12-07 |
 | validate-urp-render-graph-renderer-feature | 2026-12-07 |
+| eas-workflows | 2026-12-08 |
+| eas-simulator | 2026-12-08 |
+| eas-app-stores | 2026-12-08 |
+| eas-update-insights | 2026-12-08 |
+| eas-observe | 2026-12-08 |
