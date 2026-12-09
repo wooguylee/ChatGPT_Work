@@ -454,3 +454,7 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 
 - CohereLabs/cohere-transcribe-2.0·2.0-nano 및 동일 계열의 vLLM 배치·크기·양자화·포맷·경미한 파생본. 새 FastConformer 변형과 GQA 디코더의 처음부터 학습, 시간 정렬 학습 및 자동 언어 감지를 확인한 주요 세대 변경. 2B·450M, 한국어 등 14개 언어 음성 → 전사와 타임스탬프, 네이티브 스트리밍 미지원, Apache-2.0. 공개 12/07·관찰 12/08 KST. 근거: [2026-12-08 보고서](2026/12/2026-12-08.md)
 - GensPI/Vidu-S3의 Avatar·Editing Pro/Mini 및 같은 계열의 W4A8·INT8·포맷·경미한 파생본. 실시간 아바타·영상 편집의 본체+작업별 정제기 구조. Avatar 133B/24B 활성 또는 19B에 13B 정제기, Editing 125B/16B 활성 또는 12.8B에 6B 정제기. 공개 카드에 Game 없음. Community Model License에서 한국 제외, 별도 서면 허가 예외. 논문 제출 12/03·가중치 공개 안내 12/07·관찰 12/08 KST. 근거: [2026-12-08 보고서](2026/12/2026-12-08.md)
+
+### 2026-12-09
+
+- kyutai/DSWM·SCWM·VWM 및 같은 Beyond Pixels 연구 계열의 크기·양자화·포맷·경미한 파생본. MIRA 계열 영상 경로에 상태 토큰 경로와 상호 교차 어텐션, 독립 노이즈 학습을 추가한 DSWM이 대표. 논문 기준 1.19B, 행동·초기 관측 → 미래 영상·상태. 공식 저장소 기준 가중치 CC BY-NC-SA 4.0, 코드 MIT, DINOv3 별도. 12/04 UTC 논문 제출·12/09 KST 관찰. HF 공식 컬렉션 목록 확인, 개별 카드와 최초 다운로드 가능 시각 미확인. 근거: [2026-12-09 보고서](2026/12/2026-12-09.md)
