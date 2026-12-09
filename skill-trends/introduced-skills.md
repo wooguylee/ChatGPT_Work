@@ -578,3 +578,9 @@
 | eas-app-stores | 2026-12-08 |
 | eas-update-insights | 2026-12-08 |
 | eas-observe | 2026-12-08 |
+| inngest-brownfield-audit | 2026-12-09 |
+| inngest-events | 2026-12-09 |
+| inngest-steps | 2026-12-09 |
+| inngest-flow-control | 2026-12-09 |
+| inngest-realtime | 2026-12-09 |
+| inngest-v3-v4-migration | 2026-12-09 |
