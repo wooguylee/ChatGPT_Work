@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-10
+
+- [오늘의 보고서](2026/12/2026-12-10.md): Grafana 공식 스킬 6개 신규 소개 (performance-rca, synthetic-monitoring-checks, datasources-provisioning, adaptive-metrics, k6-test-maintenance, cloud-integrations).
+- Top Pick은 performance-rca. [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/e0d7ae0273cac1b4a02ba322708f3f86bb8adb67)의 5,704바이트 전체와 blob `d4e61c27b9d7ee337c2ae292bbae3089eff5e717`을 main에서 대조한 뒤 인덱스에 추가했다.
+- 직전 7일 보고서의 신규 40개와 인덱스를 대조해 누락이 없었다. 설치, 서비스 연결, 테스트 실행 및 운영 변경은 하지 않았다.
+
 ## 2026-12-09
 
 - [오늘의 보고서](2026/12/2026-12-09.md): Inngest 공식 스킬 6개 신규 소개 (inngest-brownfield-audit, inngest-events, inngest-steps, inngest-flow-control, inngest-realtime, inngest-v3-v4-migration).
