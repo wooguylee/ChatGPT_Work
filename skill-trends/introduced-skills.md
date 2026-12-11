@@ -590,3 +590,9 @@
 | adaptive-metrics | 2026-12-10 |
 | k6-test-maintenance | 2026-12-10 |
 | cloud-integrations | 2026-12-10 |
+| graphql-schema | 2026-12-11 |
+| graphql-operations | 2026-12-11 |
+| apollo-client | 2026-12-11 |
+| apollo-server | 2026-12-11 |
+| apollo-federation | 2026-12-11 |
+| graphos-factory | 2026-12-11 |

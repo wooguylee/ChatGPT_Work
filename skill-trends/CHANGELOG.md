@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-11
+
+- [오늘의 보고서](2026/12/2026-12-11.md): Apollo 공식 GraphQL 스킬 6개 신규 소개 (graphql-schema, graphql-operations, apollo-client, apollo-server, apollo-federation, graphos-factory).
+- Top Pick은 graphql-schema. [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/1e292c4f540ce68b39236a78326537e4fdb308df)의 5,494바이트 전체와 blob `d76d3886e6b4275fc5caf783b355314fc5928d93`의 main 반영을 확인한 뒤 인덱스를 갱신했다.
+- 직전 7일의 신규 스킬 40개를 인덱스와 대조해 누락이 없었다. 폐기 예정 apollo-connectors 대신 graphos-factory를 기록했다. 설치, API 호출, 배포는 하지 않았다.
+
 ## 2026-12-10
 
 - [오늘의 보고서](2026/12/2026-12-10.md): Grafana 공식 스킬 6개 신규 소개 (performance-rca, synthetic-monitoring-checks, datasources-provisioning, adaptive-metrics, k6-test-maintenance, cloud-integrations).
