@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-12
+
+- [오늘의 보고서](2026/12/2026-12-12.md): Flutter 공식 스킬 6개 신규 소개 (flutter-build-responsive-layout, flutter-apply-architecture-best-practices, flutter-setup-localization, flutter-setup-declarative-routing, flutter-add-widget-test, flutter-add-integration-test).
+- Top Pick은 flutter-build-responsive-layout. [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/186ea7391bdb2a95714c44faf95bb38b82066eb0)의 5,477바이트 전체를 main에서 대조한 다음 소개 인덱스를 추가했다.
+- 직전 7일 신규 41개의 인덱스 누락은 없었다. 구형 번역 예제의 synthetic-package 옵션과 현행 문서의 차이를 기록했다. 설치 및 실행은 하지 않았다.
+
 ## 2026-12-11
 
 - [오늘의 보고서](2026/12/2026-12-11.md): Apollo 공식 GraphQL 스킬 6개 신규 소개 (graphql-schema, graphql-operations, apollo-client, apollo-server, apollo-federation, graphos-factory).

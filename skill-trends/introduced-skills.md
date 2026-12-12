@@ -596,3 +596,9 @@
 | apollo-server | 2026-12-11 |
 | apollo-federation | 2026-12-11 |
 | graphos-factory | 2026-12-11 |
+| flutter-build-responsive-layout | 2026-12-12 |
+| flutter-apply-architecture-best-practices | 2026-12-12 |
+| flutter-setup-localization | 2026-12-12 |
+| flutter-setup-declarative-routing | 2026-12-12 |
+| flutter-add-widget-test | 2026-12-12 |
+| flutter-add-integration-test | 2026-12-12 |
