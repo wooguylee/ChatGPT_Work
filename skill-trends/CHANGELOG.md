@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-13
+
+- [오늘의 보고서](2026/12/2026-12-13.md): Dart 공식 스킬 6개 신규 소개 (dart-build-cli-app, dart-use-path-package, dart-resolve-package-conflicts, dart-run-static-analysis, dart-generate-test-mocks, dart-collect-coverage).
+- Top Pick은 dart-build-cli-app. [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/eea4993ef4e48b17387546a948258f1cae34cd5e)의 5,934바이트 전체와 blob `97ccc7923afaf00057179ed34a26603f45b7cda4`를 main에서 대조한 뒤 인덱스를 추가했다.
+- 직전 7일 신규 41개는 인덱스에 모두 있었다. 의존성 해결은 공식 패키지 지정 업그레이드와 변경 검토를 우선한다. 설치 및 Dart 실행은 하지 않았다.
+
 ## 2026-12-12
 
 - [오늘의 보고서](2026/12/2026-12-12.md): Flutter 공식 스킬 6개 신규 소개 (flutter-build-responsive-layout, flutter-apply-architecture-best-practices, flutter-setup-localization, flutter-setup-declarative-routing, flutter-add-widget-test, flutter-add-integration-test).

@@ -602,3 +602,9 @@
 | flutter-setup-declarative-routing | 2026-12-12 |
 | flutter-add-widget-test | 2026-12-12 |
 | flutter-add-integration-test | 2026-12-12 |
+| dart-build-cli-app | 2026-12-13 |
+| dart-use-path-package | 2026-12-13 |
+| dart-resolve-package-conflicts | 2026-12-13 |
+| dart-run-static-analysis | 2026-12-13 |
+| dart-generate-test-mocks | 2026-12-13 |
+| dart-collect-coverage | 2026-12-13 |
