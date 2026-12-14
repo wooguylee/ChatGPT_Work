@@ -488,3 +488,7 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 
 - wushuang98/Direct3D-V3·Direct3D-V3-1.1 및 같은 계열의 ComfyUI·정밀도·해상도·포맷·경미한 파생본. Direct3D-S2의 VAE 잠재 공간을 제거하고 SDF 복셀을 직접 학습·생성하는 방식과 카메라 보조 예측을 확인한 주요 세대 변경으로 첫 소개. 이미지·거친 메쉬 → 정제 메쉬, 파라미터 합계 미확인. 코드·원 가중치 카드 MIT, Qwen Turbo·DINOv3 조건 별도. 논문 제출 11/19 UTC, 1.1 생성 12/11 UTC, ComfyUI판 갱신 12/12 UTC·관찰 12/14 KST. 근거: [2026-12-14 보고서](2026/12/2026-12-14.md)
 - manina-ai/Manina-4B-HD-1.0·1.1 및 같은 세대의 GGUF·양자화·포맷·경미한 파생본. Qwen3.5-4B 기반에서 별도 공간 위치 헤드로 우회해 한 번의 순전파로 대상 유무·경계·클릭 지점을 직접 추정하는 GUI 특화 분기. 논문 4B급·HF 가중치 집계 약 4.66B, 시각 토큰 최대 1,280개(1.0), Manina Research License 1.0 비상업 연구용. 논문 제출 12/01 UTC·카드 갱신 12/11 UTC·관찰 12/14 KST. 한국어 품질·로컬 성능 미검증. 근거: [2026-12-14 보고서](2026/12/2026-12-14.md)
+
+### 2026-12-15
+
+- fishaudio/realtime1-mini-thinker·realtime1-mini-atd 및 동일 계열 정밀도·포맷·경미한 파생본. Qwen3.5-35B-A3B 본체에 인과적으로 바꾼 오디오 인코더를 연결하고 음성·텍스트 중간 학습 및 모의 통화 RL을 결합했다. 별도 ATD가 차례 판단을 맡으며 Thinker 단독은 음성 입력→텍스트·도구 호출, 발화에는 별도 TTS 필요. 언어 백본 35B/3B 활성, HF 집계 Thinker 약 36.17B·ATD 약 4.86B. Fish Audio Community License 1.1, 호스팅 및 상용 조건 별도. 발표 12/14·관찰 12/15 KST, 한국어 및 로컬 실측 미확인. 근거: [2026-12-15 보고서](2026/12/2026-12-15.md)
