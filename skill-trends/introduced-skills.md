@@ -608,3 +608,6 @@
 | dart-run-static-analysis | 2026-12-13 |
 | dart-generate-test-mocks | 2026-12-13 |
 | dart-collect-coverage | 2026-12-13 |
+| hono | 2026-12-14 |
+| hono-jsx | 2026-12-14 |
+| hono-void | 2026-12-14 |

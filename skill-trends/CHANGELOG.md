@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-14
+
+- [오늘의 보고서](2026/12/2026-12-14.md): Hono 공식 스킬 3개 신규 소개 (hono, hono-jsx, hono-void).
+- Top Pick은 hono. [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/6ee4989d387041bcc280c4c348ef2baf72ad13b4)의 3,956바이트 전체와 blob 824e08a1c0a840dc57dab4c04e700a7fc616dfb6 가 main에서 일치한 뒤 인덱스를 추가했다.
+- 직전 7일 신규 41개를 모두 인덱스에서 확인했다. 스킬 원문의 CLI @next와 레지스트리 기본 태그 차이를 기록했다. 설치 및 실행은 하지 않았다.
+
 ## 2026-12-13
 
 - [오늘의 보고서](2026/12/2026-12-13.md): Dart 공식 스킬 6개 신규 소개 (dart-build-cli-app, dart-use-path-package, dart-resolve-package-conflicts, dart-run-static-analysis, dart-generate-test-mocks, dart-collect-coverage).
