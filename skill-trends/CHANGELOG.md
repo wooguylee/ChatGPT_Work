@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-15
+
+- [오늘의 보고서](2026/12/2026-12-15.md): Biome 공식 기여자 스킬 6개 신규 소개. Top Pick: lint-rule-development.
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/7f61ea08713d2a2719b77d0f5a1c2132d8daf0de)의 전체 원문과 Git blob bd5cb886ccfa47b134726d93137b005b86c60b65 일치 검증 뒤 인덱스를 갱신했다.
+- 직전 7일 38개를 인덱스와 대조했다. 현행 .agents/skills 경로 확인, 스킬 설치·실행 없음.
+
 ## 2026-12-14
 
 - [오늘의 보고서](2026/12/2026-12-14.md): Hono 공식 스킬 3개 신규 소개 (hono, hono-jsx, hono-void).

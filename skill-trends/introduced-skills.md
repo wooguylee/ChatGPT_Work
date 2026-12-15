@@ -611,3 +611,9 @@
 | hono | 2026-12-14 |
 | hono-jsx | 2026-12-14 |
 | hono-void | 2026-12-14 |
+| lint-rule-development | 2026-12-15 |
+| eslint-migrate-options | 2026-12-15 |
+| formatter-development | 2026-12-15 |
+| diagnostics-development | 2026-12-15 |
+| testing-codegen | 2026-12-15 |
+| biome-code-review | 2026-12-15 |
