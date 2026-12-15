@@ -617,3 +617,9 @@
 | diagnostics-development | 2026-12-15 |
 | testing-codegen | 2026-12-15 |
 | biome-code-review | 2026-12-15 |
+| hf-cloud-sagemaker-deployment-planner | 2026-12-16 |
+| hf-cloud-aws-context-discovery | 2026-12-16 |
+| hf-cloud-python-env-setup | 2026-12-16 |
+| hf-cloud-sagemaker-iam-preflight | 2026-12-16 |
+| hf-cloud-serving-image-selection | 2026-12-16 |
+| hf-cloud-sagemaker-production-defaults | 2026-12-16 |

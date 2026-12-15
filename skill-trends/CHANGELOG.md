@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-16
+
+- [일일 보고서](2026/12/2026-12-16.md): Hugging Face 공식 SageMaker AI 배포 스킬 6개 신규 소개. Top Pick: hf-cloud-sagemaker-deployment-planner.
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/95c2144f4b0d92a117c3406e5db6ff1ae9e27f4e)의 전체 5,046바이트를 main에서 확인하고 blob ce467a50ff7d17d8cceb063aa1803e0d87dd1a06 일치 후 인덱스에 추가했다.
+- 직전 7일의 보고서 제목과 인덱스를 대조했다. 스킬 설치나 AWS 리소스 생성은 하지 않았다.
+
 ## 2026-12-15
 
 - [오늘의 보고서](2026/12/2026-12-15.md): Biome 공식 기여자 스킬 6개 신규 소개. Top Pick: lint-rule-development.
