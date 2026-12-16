@@ -497,3 +497,8 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 
 - llamaindex/OCRia-nano의 1.5 및 해당 세대 ONNX·포맷·경미한 파생본. 1.0 대비 HGNetV2-b0 LayoutNet, 축 방향 어텐션 표 구조 헤드, 검출부 변경과 다국어 인식 재학습을 확인한 주요 세대 변경. 전체 32M·OCR 부분 25.3M, CPU 문서 파싱, 수정 Open RAIL-M·LiteParse 별도 Apache-2.0. 발표 12/10·관찰 12/16 KST, 한국어 팩스·사용자 PC 미실측. 근거: [2026-12-16 보고서](2026/12/2026-12-16.md)
 - thinkingmachines/Inkling-2-Mini·Mini-Base 및 해당 반복 구조의 정밀도·포맷·경미한 파생본. 24층 중 12층을 공유해 세 번 실행하고 전문가 가지치기 후 다시 학습한 주요 구조 분기. 26.4B 전체·3.4B 한 번 통과 기준·토큰당 5.4B 가중치 활성화, 이미지·텍스트→텍스트, 카드 Apache-2.0. Mini 발표 11/20·카드 갱신 12/11 UTC·관찰 12/16 KST, 한국어와 로컬 구동 미검증. 근거: [2026-12-16 보고서](2026/12/2026-12-16.md)
+
+### 2026-12-17
+
+- naklecha/caramel-2 및 같은 세대의 MLX·양자화·포맷·경미한 파생본. 텍스트 없이 학습한 Caramel-1 음성→음성에서 영어 텍스트→음성으로 입력·작업을 바꾼 주요 세대 변경. 본체 약 1.1B, 48kHz, 카드 Apache-2.0·NOTICE 확인. 발표 12/15(사이트 표기)·HF 생성 12/16 UTC·관찰 12/17 KST. 한국어·비Mac 구동 미검증. 근거: [2026-12-17 보고서](2026/12/2026-12-17.md)
+- mrfakename/overtone Base·Small 및 같은 모델의 포맷·양자화·경미한 파생본. Mid/Side 복소 스펙트럼, Conv U-Net·축 방향 DiT와 2단계 flow matching으로 압축·대역 제한 스테레오를 48kHz 출력으로 보정. 30.8M·18.7M, 카드 Apache-2.0, 실험판. HF 생성 12/12·갱신 12/16 UTC·관찰 12/17 KST. 근거: [2026-12-17 보고서](2026/12/2026-12-17.md)
