@@ -492,3 +492,8 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 ### 2026-12-15
 
 - fishaudio/realtime1-mini-thinker·realtime1-mini-atd 및 동일 계열 정밀도·포맷·경미한 파생본. Qwen3.5-35B-A3B 본체에 인과적으로 바꾼 오디오 인코더를 연결하고 음성·텍스트 중간 학습 및 모의 통화 RL을 결합했다. 별도 ATD가 차례 판단을 맡으며 Thinker 단독은 음성 입력→텍스트·도구 호출, 발화에는 별도 TTS 필요. 언어 백본 35B/3B 활성, HF 집계 Thinker 약 36.17B·ATD 약 4.86B. Fish Audio Community License 1.1, 호스팅 및 상용 조건 별도. 발표 12/14·관찰 12/15 KST, 한국어 및 로컬 실측 미확인. 근거: [2026-12-15 보고서](2026/12/2026-12-15.md)
+
+### 2026-12-16
+
+- llamaindex/OCRia-nano의 1.5 및 해당 세대 ONNX·포맷·경미한 파생본. 1.0 대비 HGNetV2-b0 LayoutNet, 축 방향 어텐션 표 구조 헤드, 검출부 변경과 다국어 인식 재학습을 확인한 주요 세대 변경. 전체 32M·OCR 부분 25.3M, CPU 문서 파싱, 수정 Open RAIL-M·LiteParse 별도 Apache-2.0. 발표 12/10·관찰 12/16 KST, 한국어 팩스·사용자 PC 미실측. 근거: [2026-12-16 보고서](2026/12/2026-12-16.md)
+- thinkingmachines/Inkling-2-Mini·Mini-Base 및 해당 반복 구조의 정밀도·포맷·경미한 파생본. 24층 중 12층을 공유해 세 번 실행하고 전문가 가지치기 후 다시 학습한 주요 구조 분기. 26.4B 전체·3.4B 한 번 통과 기준·토큰당 5.4B 가중치 활성화, 이미지·텍스트→텍스트, 카드 Apache-2.0. Mini 발표 11/20·카드 갱신 12/11 UTC·관찰 12/16 KST, 한국어와 로컬 구동 미검증. 근거: [2026-12-16 보고서](2026/12/2026-12-16.md)
