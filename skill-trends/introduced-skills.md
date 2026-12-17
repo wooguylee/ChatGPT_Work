@@ -623,3 +623,8 @@
 | hf-cloud-sagemaker-iam-preflight | 2026-12-16 |
 | hf-cloud-serving-image-selection | 2026-12-16 |
 | hf-cloud-sagemaker-production-defaults | 2026-12-16 |
+| email-best-practices | 2026-12-17 |
+| resend | 2026-12-17 |
+| react-email | 2026-12-17 |
+| resend-cli | 2026-12-17 |
+| agent-email-inbox | 2026-12-17 |

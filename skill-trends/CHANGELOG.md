@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-17
+
+- [일일 보고서](2026/12/2026-12-17.md): Resend 이메일 스킬 5개 신규 소개. Top Pick: email-best-practices.
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/56b2d35562749c93d486cb46a14423eab9bdd9e5)의 전체 3,842바이트를 main에서 읽고 blob 8b7d38fb8a62a5b9d9885b150943f4d0e25609e2 일치를 확인한 후 인덱스를 갱신했다.
+- 직전 7일 보고서의 스킬 39개를 인덱스와 대조했다. 설치·DNS 변경·메일 발송 없음.
+
 ## 2026-12-16
 
 - [일일 보고서](2026/12/2026-12-16.md): Hugging Face 공식 SageMaker AI 배포 스킬 6개 신규 소개. Top Pick: hf-cloud-sagemaker-deployment-planner.
