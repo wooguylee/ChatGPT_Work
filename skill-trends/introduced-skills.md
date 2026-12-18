@@ -628,3 +628,9 @@
 | react-email | 2026-12-17 |
 | resend-cli | 2026-12-17 |
 | agent-email-inbox | 2026-12-17 |
+| start-core | 2026-12-18 |
+| execution-model | 2026-12-18 |
+| server-functions | 2026-12-18 |
+| server-routes | 2026-12-18 |
+| middleware | 2026-12-18 |
+| deployment | 2026-12-18 |

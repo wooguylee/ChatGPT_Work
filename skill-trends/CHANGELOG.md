@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-18
+
+- [일일 보고서](2026/12/2026-12-18.md): TanStack Start 공식 스킬 6개 신규 소개. Top Pick: execution-model.
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/e82bf602f7b94aa3338de74146005898cdb291c5)의 전체 4,879바이트를 main에서 읽고 blob 8ea0dc08084c4eace59bd9d3641189a0997a5429 일치를 확인한 후 인덱스를 갱신했다.
+- 직전 7일 보고서의 스킬 38개를 인덱스와 대조했다. 설치·빌드·배포 없음.
+
 ## 2026-12-17
 
 - [일일 보고서](2026/12/2026-12-17.md): Resend 이메일 스킬 5개 신규 소개. Top Pick: email-best-practices.
