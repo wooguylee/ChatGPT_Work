@@ -502,3 +502,9 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 
 - naklecha/caramel-2 및 같은 세대의 MLX·양자화·포맷·경미한 파생본. 텍스트 없이 학습한 Caramel-1 음성→음성에서 영어 텍스트→음성으로 입력·작업을 바꾼 주요 세대 변경. 본체 약 1.1B, 48kHz, 카드 Apache-2.0·NOTICE 확인. 발표 12/15(사이트 표기)·HF 생성 12/16 UTC·관찰 12/17 KST. 한국어·비Mac 구동 미검증. 근거: [2026-12-17 보고서](2026/12/2026-12-17.md)
 - mrfakename/overtone Base·Small 및 같은 모델의 포맷·양자화·경미한 파생본. Mid/Side 복소 스펙트럼, Conv U-Net·축 방향 DiT와 2단계 flow matching으로 압축·대역 제한 스테레오를 48kHz 출력으로 보정. 30.8M·18.7M, 카드 Apache-2.0, 실험판. HF 생성 12/12·갱신 12/16 UTC·관찰 12/17 KST. 근거: [2026-12-17 보고서](2026/12/2026-12-17.md)
+
+### 2026-12-18
+
+- mistralai/NemoChonk-Nano-95B-A7B-Preview·NemoChonk-Flash-422B-A24B-Preview 및 동일 계열 크기·정밀도·포맷·경미한 파생본. NVIDIA 공동 사전학습 MoE, Nano 95.2B/6.7B 활성·Flash 422.1B/24.1B 활성, 텍스트·이미지→텍스트, 카드 1M 문맥. Mistral 5 Ecosystem Open-Weight License, 12/17 발표·12/18 KST 관찰. 근거: [2026-12-18 보고서](2026/12/2026-12-18.md)
+- apple/FLiTo 1단계·4단계 및 같은 계열 포맷·경미한 파생본. 다단계 LiTo 교사로부터 이미지 감독 손실을 사용해 새 생성기를 학습, LiTo 잠재 토큰→3D Gaussian·메시. 전체 파라미터 미확인, 1단계 체크포인트 4.1GB, Apple AMLR 및 의존 모델 별도 조건. HF 갱신 12/17 UTC·관찰 12/18 KST. 근거: [2026-12-18 보고서](2026/12/2026-12-18.md)
+- Maincode/Matilda-Quokka-1-40B 및 동일 구조의 정밀도·포맷·경미한 파생본. 기존 Qwen 27B 둘의 앞뒤 층을 새 Relay로 연결해 추가 사전학습·후학습한 주요 구조 분기. 공식 39.1B·96층, 텍스트→텍스트, 카드 Apache-2.0, HF 갱신 12/17 UTC·관찰 12/18 KST. 근거: [2026-12-18 보고서](2026/12/2026-12-18.md)
