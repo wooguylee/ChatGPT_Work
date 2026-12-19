@@ -508,3 +508,8 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 - mistralai/NemoChonk-Nano-95B-A7B-Preview·NemoChonk-Flash-422B-A24B-Preview 및 동일 계열 크기·정밀도·포맷·경미한 파생본. NVIDIA 공동 사전학습 MoE, Nano 95.2B/6.7B 활성·Flash 422.1B/24.1B 활성, 텍스트·이미지→텍스트, 카드 1M 문맥. Mistral 5 Ecosystem Open-Weight License, 12/17 발표·12/18 KST 관찰. 근거: [2026-12-18 보고서](2026/12/2026-12-18.md)
 - apple/FLiTo 1단계·4단계 및 같은 계열 포맷·경미한 파생본. 다단계 LiTo 교사로부터 이미지 감독 손실을 사용해 새 생성기를 학습, LiTo 잠재 토큰→3D Gaussian·메시. 전체 파라미터 미확인, 1단계 체크포인트 4.1GB, Apple AMLR 및 의존 모델 별도 조건. HF 갱신 12/17 UTC·관찰 12/18 KST. 근거: [2026-12-18 보고서](2026/12/2026-12-18.md)
 - Maincode/Matilda-Quokka-1-40B 및 동일 구조의 정밀도·포맷·경미한 파생본. 기존 Qwen 27B 둘의 앞뒤 층을 새 Relay로 연결해 추가 사전학습·후학습한 주요 구조 분기. 공식 39.1B·96층, 텍스트→텍스트, 카드 Apache-2.0, HF 갱신 12/17 UTC·관찰 12/18 KST. 근거: [2026-12-18 보고서](2026/12/2026-12-18.md)
+
+### 2026-12-19
+
+- sabicap/sabi-noema-1.5 — Sabi-Noema 및 Qwen3.8-27B 기반. LoopRes 두 번째 경로, 별도 캐시·상태, 학습 라우터로 단순 미세조정과 구별. HF 약 27.36B, Apache-2.0. 기본 런타임에서 반복 경로가 생략될 수 있음. 12월 개발사 발표, 12/19 KST 관찰. 같은 계열의 BF16/GGUF·양자화는 별도 집계 제외. 근거: [2026-12-19 보고서](2026/12/2026-12-19.md)
+- SteelmanLabs/Dexter-1-0.8B — Holo-3.1/Qwen3.5 기반, 별도 상태 분류 및 좌표·제스처 헤드를 사용한 VLA. 0.8B, Apache-2.0. 카드 12/10 공개, 12/19 KST 관찰. 같은 계열의 양자화·포맷 변환 제외. 근거: [2026-12-19 보고서](2026/12/2026-12-19.md)
