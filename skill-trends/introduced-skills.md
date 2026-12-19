@@ -634,3 +634,9 @@
 | server-routes | 2026-12-18 |
 | middleware | 2026-12-18 |
 | deployment | 2026-12-18 |
+| provider-upgrade | 2026-12-19 |
+| pulumi-component | 2026-12-19 |
+| pulumi-automation-api | 2026-12-19 |
+| pulumi-debug-failed-operation | 2026-12-19 |
+| pulumi-context-api | 2026-12-19 |
+| pulumi-delivery | 2026-12-19 |
