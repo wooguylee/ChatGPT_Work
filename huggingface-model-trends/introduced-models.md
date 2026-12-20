@@ -518,3 +518,8 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 
 - facebook/DeFormer — 스테레오 혼합 음원에서 잠재공간의 시간·주파수 어텐션과 공용 디코더로 12종 스템 분리. 논문 155.8M, S 46.0M, M 152.5M은 한 계열. CC BY-NC 4.0, 12/16 UTC 논문·12/20 KST 관찰. 근거: [2026-12-20 보고서](2026/12/2026-12-20.md)
 - GeneralReasoning/Relic-Y2K-20B-Chat — 2000년 이전 자료로 처음부터 사전학습하고 시대에 맞게 필터링한 중간학습을 추가. 로컬·전역 어텐션 배치가 일반 Qwen3와 다름. 약 20B, Apache-2.0, 12/17 UTC HF 생성·12/20 KST 관찰. Base·Chat 및 변환판은 한 계열. 근거: [2026-12-20 보고서](2026/12/2026-12-20.md)
+
+### 2026-12-21
+
+- nvidia/Nemotron-Labs-Cascade-3-30B-A3B — Cascade-2와 같은 Nemotron-3-Nano 기반, 약 100만 환경·과제로 Cascade RL 및 온폴리시 다영역 증류 확대. 표기 30B·활성 약 3B, 체크포인트 31.58B, OpenMDW 1.1. 12/18 발표, 12/21 KST 관찰. 같은 계열 파생·양자화 제외. 근거: [2026-12-21 보고서](2026/12/2026-12-21.md)
+- google/gmr-v4 — TIPSv2 ViT-L에 교차 어텐션 회귀 헤드를 두어 얼굴 이미지에서 별도 GNM v4 헤드용 3D 파라미터 추정. FP32 TFLite 파일 약 1.87GB, Apache-2.0. HF 생성 12/16 UTC, 12/21 KST 관찰. 같은 계열의 변환판은 제외. 근거: [2026-12-21 보고서](2026/12/2026-12-21.md)
