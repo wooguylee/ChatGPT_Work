@@ -640,3 +640,9 @@
 | pulumi-debug-failed-operation | 2026-12-19 |
 | pulumi-context-api | 2026-12-19 |
 | pulumi-delivery | 2026-12-19 |
+| blueprint | 2026-12-20 |
+| wp-env | 2026-12-20 |
+| wp-patterns | 2026-12-20 |
+| wp-interactivity-api | 2026-12-20 |
+| wp-performance | 2026-12-20 |
+| wp-phpstan | 2026-12-20 |

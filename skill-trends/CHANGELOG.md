@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-20
+
+- [일일 보고서](2026/12/2026-12-20.md): WordPress 공식 스킬 6개. Top Pick: wp-performance.
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/4a2461b7a137e3554417fe4aa9b1f73ef8718188): 4468바이트와 main blob eab00630e5a9eb47ce884a42eb4fc73aac3942c4 확인.
+- 최근 7편의 스킬 38개를 기존 인덱스와 대조. 누락 없음.
+
 ## 2026-12-19
 
 - [일일 보고서](2026/12/2026-12-19.md): Pulumi 공식 스킬 6개. Top Pick: provider-upgrade.
