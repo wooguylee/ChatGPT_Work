@@ -646,3 +646,9 @@
 | wp-interactivity-api | 2026-12-20 |
 | wp-performance | 2026-12-20 |
 | wp-phpstan | 2026-12-20 |
+| shopify-admin | 2026-12-21 |
+| shopify-custom-data | 2026-12-21 |
+| shopify-storefront-graphql | 2026-12-21 |
+| shopify-liquid | 2026-12-21 |
+| shopify-hydrogen | 2026-12-21 |
+| shopify-functions | 2026-12-21 |

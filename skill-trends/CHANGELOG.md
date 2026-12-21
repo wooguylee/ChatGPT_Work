@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-21
+
+- [일일 보고서](2026/12/2026-12-21.md): Shopify 공식 스킬 6개. Top Pick: shopify-custom-data.
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/0a36f3f6a43fb4d9f1582425530c0f7518330325): 4587바이트와 main blob 4639433e6a82a3433733cfa13b46e3df1f886794 확인.
+- 최근 7편의 스킬 38개를 기존 인덱스와 대조. 누락 없음.
+
 ## 2026-12-20
 
 - [일일 보고서](2026/12/2026-12-20.md): WordPress 공식 스킬 6개. Top Pick: wp-performance.
