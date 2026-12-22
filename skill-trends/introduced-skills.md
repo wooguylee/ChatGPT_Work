@@ -652,3 +652,8 @@
 | shopify-liquid | 2026-12-21 |
 | shopify-hydrogen | 2026-12-21 |
 | shopify-functions | 2026-12-21 |
+| laravel-best-practices | 2026-12-22 |
+| pennant-development | 2026-12-22 |
+| tailwindcss-development | 2026-12-22 |
+| ai-sdk-development | 2026-12-22 |
+| deploying-to-cloud | 2026-12-22 |

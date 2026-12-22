@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-22
+
+- [일일 보고서](2026/12/2026-12-22.md): Laravel 공식 스킬 5개. Top Pick: laravel-best-practices.
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/320a00bd9431d24a0e194cb5d45ec6c8622f9a06): 4636바이트와 main blob c12bae632b806300a508728657bb545ae3698f07 확인.
+- 최근 7편의 스킬 41개를 기존 인덱스와 대조. 누락 없음.
+
 ## 2026-12-21
 
 - [일일 보고서](2026/12/2026-12-21.md): Shopify 공식 스킬 6개. Top Pick: shopify-custom-data.
