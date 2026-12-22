@@ -523,3 +523,8 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 
 - nvidia/Nemotron-Labs-Cascade-3-30B-A3B — Cascade-2와 같은 Nemotron-3-Nano 기반, 약 100만 환경·과제로 Cascade RL 및 온폴리시 다영역 증류 확대. 표기 30B·활성 약 3B, 체크포인트 31.58B, OpenMDW 1.1. 12/18 발표, 12/21 KST 관찰. 같은 계열 파생·양자화 제외. 근거: [2026-12-21 보고서](2026/12/2026-12-21.md)
 - google/gmr-v4 — TIPSv2 ViT-L에 교차 어텐션 회귀 헤드를 두어 얼굴 이미지에서 별도 GNM v4 헤드용 3D 파라미터 추정. FP32 TFLite 파일 약 1.87GB, Apache-2.0. HF 생성 12/16 UTC, 12/21 KST 관찰. 같은 계열의 변환판은 제외. 근거: [2026-12-21 보고서](2026/12/2026-12-21.md)
+
+### 2026-12-22
+
+- facebook/ActionMeshV2 — 고정 형태와 128개 변형 노드를 분리하고 영상 조건부 확산으로 움직임만 생성. 단일 움직임 모델이 메시·3D 가우시안을 지원하는 주요 구조 변경. 전체 파라미터 미확인, FAIR Noncommercial Research License. HF 생성 12/10 UTC, 논문 제출 12/17 UTC, 12/22 KST 관찰. 같은 세대의 포맷·양자화·경미한 파생본 제외. 근거: [2026-12-22 보고서](2026/12/2026-12-22.md)
+- third-intelligence/edama-petit-0.1-31b-a3b — 일본어·영어 중심으로 처음부터 사전학습한 Mamba-2·어텐션 혼합 MoE. 약 31.2B 전체·3.2B 활성, Apache-2.0, 연구 프리뷰. HF 생성 12/14 UTC, 12/22 KST 관찰. 같은 계열의 포맷·양자화·경미한 파생본 제외. 근거: [2026-12-22 보고서](2026/12/2026-12-22.md)
