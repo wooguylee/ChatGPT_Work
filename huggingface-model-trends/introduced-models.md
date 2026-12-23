@@ -528,3 +528,8 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 
 - facebook/ActionMeshV2 — 고정 형태와 128개 변형 노드를 분리하고 영상 조건부 확산으로 움직임만 생성. 단일 움직임 모델이 메시·3D 가우시안을 지원하는 주요 구조 변경. 전체 파라미터 미확인, FAIR Noncommercial Research License. HF 생성 12/10 UTC, 논문 제출 12/17 UTC, 12/22 KST 관찰. 같은 세대의 포맷·양자화·경미한 파생본 제외. 근거: [2026-12-22 보고서](2026/12/2026-12-22.md)
 - third-intelligence/edama-petit-0.1-31b-a3b — 일본어·영어 중심으로 처음부터 사전학습한 Mamba-2·어텐션 혼합 MoE. 약 31.2B 전체·3.2B 활성, Apache-2.0, 연구 프리뷰. HF 생성 12/14 UTC, 12/22 KST 관찰. 같은 계열의 포맷·양자화·경미한 파생본 제외. 근거: [2026-12-22 보고서](2026/12/2026-12-22.md)
+
+### 2026-12-23
+
+- TelegramMessenger/TinyASR — Zipformer·Zapformer 언어팩 및 원본 FP32·역양자화 체크포인트와 INT4 런타임을 한 배포 계열로 집계. YODAS v3 중심 학습, 한국어 Zapformer 원본 FP32 약 274.59MB·INT4 압축 36.0MiB, 전체 파라미터 미확인. GPL-3.0 이상(카드 설명), 12/17 UTC HF 생성·12/23 KST 관찰. 근거: [2026-12-23 보고서](2026/12/2026-12-23.md)
+- Sandflow/dust-research-v1-9b·4b·2b — Qwen3.5 기반 후속 학습, 11만 개 이상 Sand3D 자산 자료와 실행 가능성·연결성·절대 스케일·외형·기하 보상 강화학습으로 주요 출력 기능 변경. 9B HF 약 9.41B, 카드 CC BY-NC 4.0. HF 9B 생성 12/04 UTC, 논문 제출 12/13 UTC·12/23 KST 관찰. 같은 계열 ComfyUI·크기·포맷·양자화·경미한 튜닝 제외. 근거: [2026-12-23 보고서](2026/12/2026-12-23.md)
