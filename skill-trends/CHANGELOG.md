@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-23
+
+- [일일 보고서](2026/12/2026-12-23.md): .NET 공식 MSBuild 스킬 6개. Top Pick: binlog-failure-analysis.
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/922471df5969410abc720f8c738a35614deb4697): 5647바이트와 main blob df77cd8e8ecd6e6435d733ebcc27356841039a2d 확인.
+- 최근 7편의 스킬 40개를 기존 인덱스와 대조. 누락 없음.
+
 ## 2026-12-22
 
 - [일일 보고서](2026/12/2026-12-22.md): Laravel 공식 스킬 5개. Top Pick: laravel-best-practices.
