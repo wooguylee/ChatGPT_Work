@@ -663,3 +663,9 @@
 | check-bin-obj-clash | 2026-12-23 |
 | eliminate-redundant-restores | 2026-12-23 |
 | find-repeated-work-within-one-build | 2026-12-23 |
+| component-docs | 2026-12-24 |
+| write-stories | 2026-12-24 |
+| test-stories | 2026-12-24 |
+| ui-review | 2026-12-24 |
+| implement-cmsds-react-components | 2026-12-24 |
+| review-cmsds-accessibility | 2026-12-24 |

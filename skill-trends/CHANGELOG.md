@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-24
+
+- [일일 보고서](2026/12/2026-12-24.md): Storybook 공식 스킬 4개와 CMSDS 공식 스킬 2개. Top Pick: test-stories.
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/6ce25bce6770d819d5b1a804fd308ff251554690): 6779바이트와 main blob 17227c8f79131c17bbab64b03b101db7187bd49d 확인.
+- 최근 7편의 스킬 40개를 기존 인덱스와 대조. 누락 없음.
+
 ## 2026-12-23
 
 - [일일 보고서](2026/12/2026-12-23.md): .NET 공식 MSBuild 스킬 6개. Top Pick: binlog-failure-analysis.
