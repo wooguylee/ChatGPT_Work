@@ -533,3 +533,9 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 
 - TelegramMessenger/TinyASR — Zipformer·Zapformer 언어팩 및 원본 FP32·역양자화 체크포인트와 INT4 런타임을 한 배포 계열로 집계. YODAS v3 중심 학습, 한국어 Zapformer 원본 FP32 약 274.59MB·INT4 압축 36.0MiB, 전체 파라미터 미확인. GPL-3.0 이상(카드 설명), 12/17 UTC HF 생성·12/23 KST 관찰. 근거: [2026-12-23 보고서](2026/12/2026-12-23.md)
 - Sandflow/dust-research-v1-9b·4b·2b — Qwen3.5 기반 후속 학습, 11만 개 이상 Sand3D 자산 자료와 실행 가능성·연결성·절대 스케일·외형·기하 보상 강화학습으로 주요 출력 기능 변경. 9B HF 약 9.41B, 카드 CC BY-NC 4.0. HF 9B 생성 12/04 UTC, 논문 제출 12/13 UTC·12/23 KST 관찰. 같은 계열 ComfyUI·크기·포맷·양자화·경미한 튜닝 제외. 근거: [2026-12-23 보고서](2026/12/2026-12-23.md)
+
+### 2026-12-24
+
+- nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 — Dory1.0 대비 GDP·전체 어텐션 혼합 층, 적응형 반복 상태 갱신, 반복 조건, depth distillation을 도입한 주요 세대 변경. HF 약 4.116B, 영어 텍스트, 256K 문맥, OpenMDW 1.1. 공식 발표 12/22·12/24 KST 관찰. 동일 BF16·NVFP4·GGUF 및 경미한 파생본 제외. 근거: [2026-12-24 보고서](2026/12/2026-12-24.md)
+- PrimeIntellect/INTELLECT-4 — DeepSeek-V4-Flash-Base 기반, 지속 Python 커널·컨텍스트 압축·하위 작업 위임을 학습한 RLM과 대규모 SFT·비동기 RL. 284B 전체·13B 활성, MIT. 12/18 발표·12/24 KST 관찰. 동일 MXFP8·BF16·포맷·경미한 파생본 제외. 근거: [2026-12-24 보고서](2026/12/2026-12-24.md)
+- perplexity-ai/hydra-1-flash — GLM-5.3-Flash 기반, 약 212B 학습 토큰의 비동기 공동 조사 RL 및 지연·도구 비용 보상으로 주요 학습 목적 변경. HF 약 321.32B, MIT. HF 생성 12/15 UTC·논문 제출 12/21 UTC·12/24 KST 관찰. 동일 FP8·포맷·경미한 파생본 제외. 근거: [2026-12-24 보고서](2026/12/2026-12-24.md)
