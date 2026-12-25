@@ -539,3 +539,9 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 - nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 — Dory1.0 대비 GDP·전체 어텐션 혼합 층, 적응형 반복 상태 갱신, 반복 조건, depth distillation을 도입한 주요 세대 변경. HF 약 4.116B, 영어 텍스트, 256K 문맥, OpenMDW 1.1. 공식 발표 12/22·12/24 KST 관찰. 동일 BF16·NVFP4·GGUF 및 경미한 파생본 제외. 근거: [2026-12-24 보고서](2026/12/2026-12-24.md)
 - PrimeIntellect/INTELLECT-4 — DeepSeek-V4-Flash-Base 기반, 지속 Python 커널·컨텍스트 압축·하위 작업 위임을 학습한 RLM과 대규모 SFT·비동기 RL. 284B 전체·13B 활성, MIT. 12/18 발표·12/24 KST 관찰. 동일 MXFP8·BF16·포맷·경미한 파생본 제외. 근거: [2026-12-24 보고서](2026/12/2026-12-24.md)
 - perplexity-ai/hydra-1-flash — GLM-5.3-Flash 기반, 약 212B 학습 토큰의 비동기 공동 조사 RL 및 지연·도구 비용 보상으로 주요 학습 목적 변경. HF 약 321.32B, MIT. HF 생성 12/15 UTC·논문 제출 12/21 UTC·12/24 KST 관찰. 동일 FP8·포맷·경미한 파생본 제외. 근거: [2026-12-24 보고서](2026/12/2026-12-24.md)
+
+### 2026-12-25
+
+- tencent/Hy4.1-flash — Hy4 대비 IndexPool·SWA hybrid attention, LatentMoE, N-gram Engram과 DFly2.1로 구조 변경. 220B 전체·약 12B 활성, Tencent Hy License 1.0, 텍스트·이미지→텍스트. HF 생성 12/22 UTC·12/25 KST 관찰. 동일 INT4·GGUF·포맷·경미한 파생본 제외. 근거: [2026-12-25 보고서](2026/12/2026-12-25.md)
+- sensenova/SenseNova-Decision-4B — Qwen3.5-4B 백본에 선택·점수·경계 상자·영상 시간 구간 및 품질 예측 헤드를 추가해 비생성 구조화 출력으로 주요 구조 변경. HF 약 4.547B, Apache-2.0. HF 생성 12/21 UTC·공식 자료 발표 12/22~23·12/25 KST 관찰. 같은 계열 GGUF Q4/Q8·포맷·경미한 파생본 제외. 근거: [2026-12-25 보고서](2026/12/2026-12-25.md)
+- inclusionAI/Agent-Venus-35BA3B·125BA6B — Qwen4-35B-A3B·Qwen3.8-Flash-Next 후학습, 환경·검증·자료 반복 개선, 권한 비교 사례와 단계별 안전 학습 결합. 개발사 35B/3B·125B/6B 활성, HF 저장 텐서 약 56.82B·180B(차이 원인 미확인). 35B Apache-2.0·125B Qwen Community 1.0. HF 생성 12/22 UTC·논문 제출 12/23 UTC·12/25 KST 관찰. 같은 계열 크기·포맷·양자화·경미한 파생본 제외. 근거: [2026-12-25 보고서](2026/12/2026-12-25.md)
