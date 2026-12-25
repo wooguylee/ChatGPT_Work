@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-25
+
+- [일일 보고서](2026/12/2026-12-25.md): Datadog Labs 공식 AI 관찰·진단 스킬 6개. Top Pick: agent-observability-trace-rca.
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/946335be290dcbe0d9fc01092a85a3bc6137a44c): 6772바이트와 main blob 6d519b09fb680b0c99139999951d11df56e8c5e1 확인.
+- 최근 7편의 스킬 41개를 기존 인덱스와 대조. 누락 없음.
+
 ## 2026-12-24
 
 - [일일 보고서](2026/12/2026-12-24.md): Storybook 공식 스킬 4개와 CMSDS 공식 스킬 2개. Top Pick: test-stories.

@@ -669,3 +669,9 @@
 | ui-review | 2026-12-24 |
 | implement-cmsds-react-components | 2026-12-24 |
 | review-cmsds-accessibility | 2026-12-24 |
+| dd-openai-codex-onboarding | 2026-12-25 |
+| dd-openai-usage-and-cost | 2026-12-25 |
+| dd-instrument-llmo | 2026-12-25 |
+| agent-observability-trace-rca | 2026-12-25 |
+| agent-observability-session-classify | 2026-12-25 |
+| agent-observability-replay-trace | 2026-12-25 |
