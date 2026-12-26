@@ -545,3 +545,11 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 - tencent/Hy4.1-flash — Hy4 대비 IndexPool·SWA hybrid attention, LatentMoE, N-gram Engram과 DFly2.1로 구조 변경. 220B 전체·약 12B 활성, Tencent Hy License 1.0, 텍스트·이미지→텍스트. HF 생성 12/22 UTC·12/25 KST 관찰. 동일 INT4·GGUF·포맷·경미한 파생본 제외. 근거: [2026-12-25 보고서](2026/12/2026-12-25.md)
 - sensenova/SenseNova-Decision-4B — Qwen3.5-4B 백본에 선택·점수·경계 상자·영상 시간 구간 및 품질 예측 헤드를 추가해 비생성 구조화 출력으로 주요 구조 변경. HF 약 4.547B, Apache-2.0. HF 생성 12/21 UTC·공식 자료 발표 12/22~23·12/25 KST 관찰. 같은 계열 GGUF Q4/Q8·포맷·경미한 파생본 제외. 근거: [2026-12-25 보고서](2026/12/2026-12-25.md)
 - inclusionAI/Agent-Venus-35BA3B·125BA6B — Qwen4-35B-A3B·Qwen3.8-Flash-Next 후학습, 환경·검증·자료 반복 개선, 권한 비교 사례와 단계별 안전 학습 결합. 개발사 35B/3B·125B/6B 활성, HF 저장 텐서 약 56.82B·180B(차이 원인 미확인). 35B Apache-2.0·125B Qwen Community 1.0. HF 생성 12/22 UTC·논문 제출 12/23 UTC·12/25 KST 관찰. 같은 계열 크기·포맷·양자화·경미한 파생본 제외. 근거: [2026-12-25 보고서](2026/12/2026-12-25.md)
+
+### 2026-12-26
+
+- bgub/pokka — Pokka 1.0·Mini를 한 계열로 집계. Pocket TTS 코드·Mimi 잠재 표현 활용, 다국어 처음부터 학습·Prefix-LM·flow head·Vocos·단일 패스 CFG 증류. 421M·Mini 91M(보코더 포함 120M), 한국어 포함 25·15개 언어. Apache-2.0, Mimi CC BY 4.0·음성 등 별도. HF 생성 12/11 UTC·12/26 KST 관찰. 동일 Q8·FP32·WebGPU·포맷·경미한 파생본 제외. 근거: [2026-12-26 보고서](2026/12/2026-12-26.md)
+- inworld/voice-isolator-v1.5 — v1 64M 음성 본체에 약 66.8M의 별도 보컬 분기, 게이트·스테레오 채널 어댑터 및 보컬·반주 디코더를 추가한 주요 세대 변경. 오프라인 130.9M, Apache-2.0, 기존 실시간 58.2M은 동일. HF 생성 12/22 UTC·12/26 KST 관찰. 동일 포맷·양자화·경미한 파생본 제외. 근거: [2026-12-26 보고서](2026/12/2026-12-26.md)
+- facebook/cowtracker2 — VGGT-Omega 특징 기반 지정점 단위 토큰과 공유 보조점, 별도 움직임 상태 헤드로 조밀 추적 구조 변경. FP32 가중치 3.9GB, 전체 파라미터 미확인. FAIR Noncommercial Research License. 논문 12/22 UTC·HF 생성 12/23 UTC·12/26 KST 관찰. 동일 포맷·양자화·경미한 파생본 제외. 근거: [2026-12-26 보고서](2026/12/2026-12-26.md)
+- divergentlabs/alderson — 이벤트 인코더 및 개체별 상태 갱신 모델 결합, 로컬 HTTP/WAF·Cloud/IAM·Host/OS 분류. 임베딩 제외 활성 4.54M, 전체 규모와 초기 계보 미확인, Apache-2.0. HF 생성 12/23 UTC·12/26 KST 관찰. 동일 INT8·ONNX·포맷·경미한 파생본 제외. 근거: [2026-12-26 보고서](2026/12/2026-12-26.md)
+- KingNish/Chotu-TTS-v0.3 — Kokoro 합성 데이터와 정렬을 활용한 자체 가중치 공유 Transformer·ConvNeXt 보코더, 3단계 학습. 792,489개, 영어, Apache-2.0 카드 표기·원천 자료 별도. HF 생성 11/26 UTC·갱신 12/25 UTC·12/26 KST 관찰. 동일 INT8·FP32·ONNX·포맷·경미한 파생본 제외. 근거: [2026-12-26 보고서](2026/12/2026-12-26.md)
