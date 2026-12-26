@@ -675,3 +675,9 @@
 | agent-observability-trace-rca | 2026-12-25 |
 | agent-observability-session-classify | 2026-12-25 |
 | agent-observability-replay-trace | 2026-12-25 |
+| clerk-setup | 2026-12-26 |
+| clerk-react-patterns | 2026-12-26 |
+| clerk-orgs | 2026-12-26 |
+| clerk-webhooks | 2026-12-26 |
+| clerk-mcp-server | 2026-12-26 |
+| clerk-testing | 2026-12-26 |

@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-26
+
+- [일일 보고서](2026/12/2026-12-26.md): Clerk 공식 인증·조직·MCP·테스트 스킬 6개. Top Pick: clerk-orgs.
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/a220193c1290ef630a9ec465ab9adaf841ce42bd): 7739바이트와 main blob 4e53c93ba358f6a6e6cffec01afbd55bb2f8bb52 확인.
+- 최근 7편의 스킬 41개를 기존 인덱스와 대조. 누락 없음.
+
 ## 2026-12-25
 
 - [일일 보고서](2026/12/2026-12-25.md): Datadog Labs 공식 AI 관찰·진단 스킬 6개. Top Pick: agent-observability-trace-rca.
