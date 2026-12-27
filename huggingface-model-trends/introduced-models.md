@@ -553,3 +553,9 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 - facebook/cowtracker2 — VGGT-Omega 특징 기반 지정점 단위 토큰과 공유 보조점, 별도 움직임 상태 헤드로 조밀 추적 구조 변경. FP32 가중치 3.9GB, 전체 파라미터 미확인. FAIR Noncommercial Research License. 논문 12/22 UTC·HF 생성 12/23 UTC·12/26 KST 관찰. 동일 포맷·양자화·경미한 파생본 제외. 근거: [2026-12-26 보고서](2026/12/2026-12-26.md)
 - divergentlabs/alderson — 이벤트 인코더 및 개체별 상태 갱신 모델 결합, 로컬 HTTP/WAF·Cloud/IAM·Host/OS 분류. 임베딩 제외 활성 4.54M, 전체 규모와 초기 계보 미확인, Apache-2.0. HF 생성 12/23 UTC·12/26 KST 관찰. 동일 INT8·ONNX·포맷·경미한 파생본 제외. 근거: [2026-12-26 보고서](2026/12/2026-12-26.md)
 - KingNish/Chotu-TTS-v0.3 — Kokoro 합성 데이터와 정렬을 활용한 자체 가중치 공유 Transformer·ConvNeXt 보코더, 3단계 학습. 792,489개, 영어, Apache-2.0 카드 표기·원천 자료 별도. HF 생성 11/26 UTC·갱신 12/25 UTC·12/26 KST 관찰. 동일 INT8·FP32·ONNX·포맷·경미한 파생본 제외. 근거: [2026-12-26 보고서](2026/12/2026-12-26.md)
+
+### 2026-12-27
+
+- klpeng/uce-gemma — UCE Gemma·Gemini·Llama Nemotron UCE 공동 개념 계열. Gemini 임베딩의 희소 오토인코더에서 개념을 추출하고 동결된 EmbeddingGemma 2·Nemotron 임베딩에 선형 예측 헤드를 학습한 별도 구조화 출력 분기. Gemma 319M 프로젝트 표기·62,311개 개념, Apache-2.0, 기타 UCE별 조건 별도. HF 생성 11/28 UTC·갱신 12/21 UTC·12/27 KST 관찰. 같은 계열의 단순 포맷·양자화·경미한 파생본 제외. 근거: [2026-12-27 보고서](2026/12/2026-12-27.md)
+- zai-org/GLM-5.4 — 26 prelude·28층 중간 2회·24 coda의 Loop Transformer, DSA·MoE·시각 인코더·MTP. HF 약 753.99B, vLLM 약 32B 활성 표기, GLM-5.4 License. HF 생성 12/01 UTC·갱신 12/23 UTC·12/27 KST 관찰. 동일 BF16·MXFP8·양자화·포맷·경미한 파생본 제외. 근거: [2026-12-27 보고서](2026/12/2026-12-27.md)
+- inclusionAI/Ling-3.3-flash — 3.2의 63 KDA+9 Gated MLA에서 63 KDA+9 CSA, 인덱서 32헤드·4배 압축·top-2048, 위치 한도 1,048,576으로 변경한 별도 세대. 560B 전체·25B 활성, HF 약 564.47B, 카드 MIT. HF 생성 12/24 UTC·12/27 KST 관찰. 동일 DSpark·FP8·양자화·포맷·경미한 파생본 제외. 근거: [2026-12-27 보고서](2026/12/2026-12-27.md)
