@@ -694,3 +694,10 @@
 | trigger-authoring-chat-agent | 2026-12-28 |
 | trigger-chat-agent-advanced | 2026-12-28 |
 | trigger-cost-savings | 2026-12-28 |
+
+| twilio-ai-agent-architect | 2026-12-29 |
+| twilio-voice-conversation-relay | 2026-12-29 |
+| twilio-webhook-architecture | 2026-12-29 |
+| twilio-identity-verification-advisor | 2026-12-29 |
+| twilio-reliability-patterns | 2026-12-29 |
+| twilio-debugging-observability | 2026-12-29 |

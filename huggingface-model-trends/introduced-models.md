@@ -562,3 +562,7 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 
 ### 2026-12-28
 - vllm-sr/mobius-1 — 동일 FP8·INT4 및 양자화·포맷·경미한 파생본 포함. Muse-Glimmer 계보에서 LM 헤드를 판정 readout으로 변경하고 양방향 입력·독립 질문 블록 및 동결 핵심부의 확장 어댑터와 포인터/위치 헤드를 결합한 비생성형 멀티모달 판정 모델. 개발사 본체 약 28.4B, HF 언어 텐서 집계 약 26.51B, 전체 safetensors 약 60.32GB. Apache-2.0. HF 생성 12/22·갱신 12/25 UTC·12/28 KST 관찰. 근거: [2026-12-28 보고서](2026/12/2026-12-28.md)
+
+### 2026-12-29
+- facebook/stem-fission — Large·Small 및 dereverb를 동일 계열로 묶고 단순 양자화·포맷·경미한 파생본 제외. PupuM2D 사전학습 주파수별 특징으로 분리기를 조건화하는 스펙트럼 압축·변환기 및 단계별 MIMO 학습. Large 1,034M·Small 444M·dereverb 909M, 코드·가중치 MIT, 논문 12/17·HF 생성 12/24·관찰 12/29 KST. 근거: [2026-12-29 보고서](2026/12/2026-12-29.md)
+- facebook/memor — 동일 공유 공간 기억 및 디코더의 단순 크기·양자화·포맷·경미한 파생본 포함. 기하·자세로 약 2.4T 토큰 사전학습, 양방향 또는 causal SceneMemory와 동결 백본의 작업별 디코더. 연구 6B, 카드 파일 합산 41.5GB, FAIR Noncommercial Research License, HF 동의형. HF 생성 12/07·논문 12/23·관찰 12/29 KST, 파일 직접 확인 미완료. 근거: [2026-12-29 보고서](2026/12/2026-12-29.md)
