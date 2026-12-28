@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-28
+
+- [일일 보고서](2026/12/2026-12-28.md): Trigger.dev 공식 작업·실시간 UI·AI 채팅·비용 진단 스킬 6개. Top Pick: trigger-tasks.
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/d60b79f082581ffdf4cad1ab6996f64520e3bb7c): 6909바이트와 main blob baa1582f3b8fd90c7c75bffb05fa3e82f1a8cf9e 확인.
+- 최근 7편의 스킬 41개를 기존 인덱스와 대조. 누락 없음.
+
 ## 2026-12-27
 
 - [일일 보고서](2026/12/2026-12-27.md): Temporal 공식 워크플로·운영·관찰·배포 스킬 6개. Top Pick: temporal-developer.

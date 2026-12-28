@@ -559,3 +559,6 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 - klpeng/uce-gemma — UCE Gemma·Gemini·Llama Nemotron UCE 공동 개념 계열. Gemini 임베딩의 희소 오토인코더에서 개념을 추출하고 동결된 EmbeddingGemma 2·Nemotron 임베딩에 선형 예측 헤드를 학습한 별도 구조화 출력 분기. Gemma 319M 프로젝트 표기·62,311개 개념, Apache-2.0, 기타 UCE별 조건 별도. HF 생성 11/28 UTC·갱신 12/21 UTC·12/27 KST 관찰. 같은 계열의 단순 포맷·양자화·경미한 파생본 제외. 근거: [2026-12-27 보고서](2026/12/2026-12-27.md)
 - zai-org/GLM-5.4 — 26 prelude·28층 중간 2회·24 coda의 Loop Transformer, DSA·MoE·시각 인코더·MTP. HF 약 753.99B, vLLM 약 32B 활성 표기, GLM-5.4 License. HF 생성 12/01 UTC·갱신 12/23 UTC·12/27 KST 관찰. 동일 BF16·MXFP8·양자화·포맷·경미한 파생본 제외. 근거: [2026-12-27 보고서](2026/12/2026-12-27.md)
 - inclusionAI/Ling-3.3-flash — 3.2의 63 KDA+9 Gated MLA에서 63 KDA+9 CSA, 인덱서 32헤드·4배 압축·top-2048, 위치 한도 1,048,576으로 변경한 별도 세대. 560B 전체·25B 활성, HF 약 564.47B, 카드 MIT. HF 생성 12/24 UTC·12/27 KST 관찰. 동일 DSpark·FP8·양자화·포맷·경미한 파생본 제외. 근거: [2026-12-27 보고서](2026/12/2026-12-27.md)
+
+### 2026-12-28
+- vllm-sr/mobius-1 — 동일 FP8·INT4 및 양자화·포맷·경미한 파생본 포함. Muse-Glimmer 계보에서 LM 헤드를 판정 readout으로 변경하고 양방향 입력·독립 질문 블록 및 동결 핵심부의 확장 어댑터와 포인터/위치 헤드를 결합한 비생성형 멀티모달 판정 모델. 개발사 본체 약 28.4B, HF 언어 텐서 집계 약 26.51B, 전체 safetensors 약 60.32GB. Apache-2.0. HF 생성 12/22·갱신 12/25 UTC·12/28 KST 관찰. 근거: [2026-12-28 보고서](2026/12/2026-12-28.md)

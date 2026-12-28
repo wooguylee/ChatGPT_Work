@@ -687,3 +687,10 @@
 | temporal-workertuning | 2026-12-27 |
 | temporal-serverless | 2026-12-27 |
 | temporal-cloud | 2026-12-27 |
+
+| trigger-setup | 2026-12-28 |
+| trigger-tasks | 2026-12-28 |
+| trigger-realtime | 2026-12-28 |
+| trigger-authoring-chat-agent | 2026-12-28 |
+| trigger-chat-agent-advanced | 2026-12-28 |
+| trigger-cost-savings | 2026-12-28 |
