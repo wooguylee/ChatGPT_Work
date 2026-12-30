@@ -570,3 +570,8 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 ### 2026-12-30
 - openbmb/MiniCPM-o-5_5 — 기존 MiniCPM-o 4.5 총 9B 밀집 기반에서 35B-A3B MoE 및 멀티모달 인식·발화·가변 추론·도구 호출을 같은 시간축에 배치하는 OmniAgent-Flow로 구조 변경. HF 35.94B BF16·71.89GB, 카드 Apache-2.0(독립 LICENSE URL 미확인), 중국어·영어. HF 생성 12/28·갱신 12/29 UTC·12/30 KST 관찰. GGUF·GPTQ·AWQ·보조 DSpark 및 경미한 파생 제외. 근거: [2026-12-30 보고서](2026/12/2026-12-30.md)
 - inclusionAI/LLaDA3.0-Live — Ling3.0-tiny 기반 Thinker에 음성 인코더·Talker와 AR/블록 확산 공동 학습·동일 백본 자기 추측 디코딩을 추가한 음성 양방향 위임 분기. Thinker 7.9B/1.3B 활성, 전체 가중치 약 22.06GB, 전체 파라미터 미확인, 카드/코드 Apache-2.0, 중국어·영어. 논문 제출·HF 생성 12/28 UTC·12/30 KST 관찰. 동일 포맷·양자화·경미한 파생 제외. 근거: [2026-12-30 보고서](2026/12/2026-12-30.md)
+
+### 2026-12-31
+- ai-forever/Kandinsky3D-geo — DINOv3 특징 기반 BCC 격자 거친 생성·표면 정렬 상세 확산 및 희소 메시 디코딩, 2개 DiT·2개 VAE 디코더 7.33B/14.67GB, HF 카드 Apache-2.0·외부 가중치 별도. HF 생성 12/25·갱신 12/30 UTC·12/31 KST 관찰. 같은 기하 계열의 크기·양자화·포맷·경미한 파생 제외. 근거: [2026-12-31 보고서](2026/12/2026-12-31.md)
+- ecogpt/preemptive-prompter — 문자·최근 편집 이벤트 RNN과 입력 행동/시간 특징을 결합해 초안 중 가역 계산 시작 점수화, 1,106,720개·JSON 2.95MB, Noncommercial License 1.0. HF 생성·갱신 12/29 UTC·12/31 KST 관찰. 동일 모델 JavaScript·Swift·Kotlin·포맷·경미한 파생 제외. 근거: [2026-12-31 보고서](2026/12/2026-12-31.md)
+- plasmova/Superintelligence-1 — 20B 토큰 자체 사전학습 20층 72.9M 디코더, GQA·value residual·gated attention·SAPO 후학습, 공개 v1.1에 Block AttnRes 미적용. HF FP32 72,903,680개·291.65MB, Apache-2.0. HF 생성 12/25·갱신 12/27 UTC·12/31 KST 관찰. 동일 GGUF·포맷·양자화·경미한 파생 제외. 근거: [2026-12-31 보고서](2026/12/2026-12-31.md)
