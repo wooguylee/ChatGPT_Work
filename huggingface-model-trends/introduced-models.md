@@ -566,3 +566,7 @@ thinkingmachines/Inkling; zai-org/GLM-5.2; baidu/Unlimited-OCR; google/gemma-4-3
 ### 2026-12-29
 - facebook/stem-fission — Large·Small 및 dereverb를 동일 계열로 묶고 단순 양자화·포맷·경미한 파생본 제외. PupuM2D 사전학습 주파수별 특징으로 분리기를 조건화하는 스펙트럼 압축·변환기 및 단계별 MIMO 학습. Large 1,034M·Small 444M·dereverb 909M, 코드·가중치 MIT, 논문 12/17·HF 생성 12/24·관찰 12/29 KST. 근거: [2026-12-29 보고서](2026/12/2026-12-29.md)
 - facebook/memor — 동일 공유 공간 기억 및 디코더의 단순 크기·양자화·포맷·경미한 파생본 포함. 기하·자세로 약 2.4T 토큰 사전학습, 양방향 또는 causal SceneMemory와 동결 백본의 작업별 디코더. 연구 6B, 카드 파일 합산 41.5GB, FAIR Noncommercial Research License, HF 동의형. HF 생성 12/07·논문 12/23·관찰 12/29 KST, 파일 직접 확인 미완료. 근거: [2026-12-29 보고서](2026/12/2026-12-29.md)
+
+### 2026-12-30
+- openbmb/MiniCPM-o-5_5 — 기존 MiniCPM-o 4.5 총 9B 밀집 기반에서 35B-A3B MoE 및 멀티모달 인식·발화·가변 추론·도구 호출을 같은 시간축에 배치하는 OmniAgent-Flow로 구조 변경. HF 35.94B BF16·71.89GB, 카드 Apache-2.0(독립 LICENSE URL 미확인), 중국어·영어. HF 생성 12/28·갱신 12/29 UTC·12/30 KST 관찰. GGUF·GPTQ·AWQ·보조 DSpark 및 경미한 파생 제외. 근거: [2026-12-30 보고서](2026/12/2026-12-30.md)
+- inclusionAI/LLaDA3.0-Live — Ling3.0-tiny 기반 Thinker에 음성 인코더·Talker와 AR/블록 확산 공동 학습·동일 백본 자기 추측 디코딩을 추가한 음성 양방향 위임 분기. Thinker 7.9B/1.3B 활성, 전체 가중치 약 22.06GB, 전체 파라미터 미확인, 카드/코드 Apache-2.0, 중국어·영어. 논문 제출·HF 생성 12/28 UTC·12/30 KST 관찰. 동일 포맷·양자화·경미한 파생 제외. 근거: [2026-12-30 보고서](2026/12/2026-12-30.md)
