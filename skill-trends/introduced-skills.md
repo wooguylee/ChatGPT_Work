@@ -701,3 +701,10 @@
 | twilio-identity-verification-advisor | 2026-12-29 |
 | twilio-reliability-patterns | 2026-12-29 |
 | twilio-debugging-observability | 2026-12-29 |
+
+| launchdarkly-flag-discovery | 2026-12-30 |
+| launchdarkly-flag-drift | 2026-12-30 |
+| launchdarkly-flag-targeting | 2026-12-30 |
+| launchdarkly-guarded-rollout | 2026-12-30 |
+| launchdarkly-flag-cleanup | 2026-12-30 |
+| launchdarkly-approval-requests | 2026-12-30 |

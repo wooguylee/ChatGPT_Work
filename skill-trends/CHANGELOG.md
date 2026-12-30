@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2026-12-30
+
+- [일일 보고서](2026/12/2026-12-30.md): LaunchDarkly 공식 기능 플래그 조사·드리프트·타기팅·점진 출시·정리·승인 스킬 6개. Top Pick: launchdarkly-guarded-rollout.
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/564453c984f62cc843dc8119065ad2a614f5fa7a): 9955바이트와 main blob bd1d70f2a61c0ac1248585430cd28696411e0e9e 확인.
+- 최근 7편의 스킬 42개를 기존 인덱스와 대조. 누락 없음.
+
 ## 2026-12-29
 
 - [일일 보고서](2026/12/2026-12-29.md): Twilio 공식 AI 전화·웹훅·인증·운영 스킬 6개. Top Pick: twilio-webhook-architecture.
