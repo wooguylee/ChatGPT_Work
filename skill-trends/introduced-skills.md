@@ -708,3 +708,9 @@
 | launchdarkly-guarded-rollout | 2026-12-30 |
 | launchdarkly-flag-cleanup | 2026-12-30 |
 | launchdarkly-approval-requests | 2026-12-30 |
+
+| discover-trace | 2026-12-31 |
+| apm-error-investigation | 2026-12-31 |
+| nl2-nrql | 2026-12-31 |
+| kafka | 2026-12-31 |
+| pg-graph | 2026-12-31 |
