@@ -714,3 +714,10 @@
 | nl2-nrql | 2026-12-31 |
 | kafka | 2026-12-31 |
 | pg-graph | 2026-12-31 |
+
+| agent-graphs | 2027-01-01 |
+| configs-variations | 2027-01-01 |
+| built-in-metrics | 2027-01-01 |
+| custom-metrics | 2027-01-01 |
+| online-evals | 2027-01-01 |
+| configs-targeting | 2027-01-01 |
