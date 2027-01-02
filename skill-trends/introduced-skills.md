@@ -721,3 +721,9 @@
 | custom-metrics | 2027-01-01 |
 | online-evals | 2027-01-01 |
 | configs-targeting | 2027-01-01 |
+
+| cost-analysis | 2027-01-02 |
+| cost-estimation | 2027-01-02 |
+| cost-governance | 2027-01-02 |
+| aks-gpu-inference | 2027-01-02 |
+| aks-cost-optimization | 2027-01-02 |

@@ -2,6 +2,12 @@
 
 Daily Skill Trends 보고서와 소개 인덱스의 변경 기록입니다. 보고서의 날짜는 Asia/Seoul 기준입니다.
 
+## 2027-01-02
+
+- [일일 보고서](2027/01/2027-01-02.md): Microsoft Azure 공식 비용 분석·예상 견적·예산·AKS GPU 및 비용 운영 스킬 5개. Top Pick: cost-estimation.
+- [보고서 커밋](https://github.com/wooguylee/ChatGPT_Work/commit/2145879a35b8fae02da75b14fe88ca7c580d7d30): 7715바이트와 main blob ced333fed03ca9431225d9001cd97456915b0ff1 확인.
+- 최근 7편의 스킬 41개를 기존 인덱스와 대조. 누락 없음.
+
 ## 2027-01-01
 
 - [일일 보고서](2027/01/2027-01-01.md): LaunchDarkly 공식 AgentControl 모델·프롬프트 실험/에이전트 그래프/계측/평가/타기팅 스킬 6개. Top Pick: configs-variations.
